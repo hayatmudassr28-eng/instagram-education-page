@@ -1,0 +1,1 @@
+I made this page to help medical students. I could find content on subjects like pathology and physiology, but I could not find eye (ophthalmology) lectures on any platform. So my main aim was to explain the eye in an easy way.
