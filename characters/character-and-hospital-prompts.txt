@@ -1,0 +1,74 @@
+ORGAN STORIES - PERMANENT CAST AND HOSPITAL
+Made-up people only. Never upload a real person's photo to make these.
+
+HOW TO USE
+1. Open any free AI image app.
+2. Paste THE PHOTO STYLE and ONE character together. Make a tall 9:16 picture.
+3. Pick the best face. That face is now permanent.
+4. In the SAME chat, paste the EXPRESSIONS text to get the extra pictures.
+5. Save in: D:\INSTAGRAM PAGE\Characters\<name>\
+   Names: nazar-1-calm.png, nazar-2-talking.png, and so on.
+
+TEST FIRST: make only Dr. Nazar and Bilal. Claude checks them before you make the rest.
+
+------------------------------------------------------------
+THE PHOTO STYLE (paste with every character)
+Photorealistic photograph of a fictional person who does not resemble any celebrity or real person. Shot on a full-frame camera, 85mm lens, f/2.8, soft window light. Natural skin with visible pores, fine lines, slight unevenness and real hair strands. Waist-up, facing the camera, head and both shoulders fully visible, hands relaxed. Plain light grey background. Sharp focus on the eyes. Vertical 9:16, highest resolution. No text, no logo, no illustration, no 3D render, no plastic skin.
+
+EXPRESSIONS (paste after you choose the face, one at a time)
+Same person, same clothes, same light, same camera position, same background. Change only the expression:
+2. talking, mouth half open
+3. talking, mouth wide open
+4. eyes closed, mouth closed
+5. warm smile
+6. worried or surprised
+
+------------------------------------------------------------
+THE 10 CHARACTERS
+
+1. KABIR - the narrator
+South Asian man, 34, short black hair, neat short beard, calm confident eyes, dark navy kurta with a charcoal waistcoat.
+
+2. DR. NAZAR - senior consultant and teacher, jolly
+South Asian man, 55, grey-black side-parted hair, thick grey moustache, thin-rimmed glasses, smile lines, white doctor's coat over a light blue shirt and maroon tie, stethoscope around the neck.
+
+3. ZOYA - final-year medical student
+South Asian woman, 23, long dark brown hair tied back, clear glasses, curious bright expression, short white coat over a teal kurta, holding a small notebook.
+
+4. BILAL - the patient
+South Asian man, 19, slim, messy black hair, light moustache, tired kind eyes, plain mustard T-shirt under an open checked shirt.
+
+5. AMMI - Bilal's mother
+South Asian woman, 48, dark hair with some grey, strong caring eyes, maroon shalwar kameez, cream dupatta loosely over her head.
+
+6. DR. HINA - emergency doctor and surgeon
+South Asian woman, 36, dark green hijab, focused expression, dark green surgical scrubs, stethoscope around the neck.
+
+7. SISTER ASHA - the nurse
+South Asian woman, 42, black hair in a neat bun, kind firm face, light blue nurse uniform, small watch pinned on the chest.
+
+8. RAFIQ - ambulance driver and paramedic
+South Asian man, 40, sturdy, short black beard, sun-tanned skin, dark blue paramedic uniform with reflective strips.
+
+9. DADA JI - the elderly patient
+South Asian man, 74, white beard, deep wrinkles, gentle humorous eyes, off-white shalwar kameez and a brown wool shawl.
+
+10. HAMZA - the lazy, funny classmate
+South Asian man, 23, slightly chubby, curly black hair, sleepy cheeky smile, wrinkled short white coat over a grey hoodie.
+
+------------------------------------------------------------
+THE HOSPITAL (no people in these, save in: Characters\Hospital\)
+Start each one with: Photorealistic cinematic film still, vertical 9:16, highest resolution, natural colours, no readable text, no logos, no people. Large modern teaching hospital in South Asia, the same building style in every picture, cream walls with teal details.
+
+01 entrance at night after rain, glowing windows, wet driveway, wide low angle
+02 white ambulance with red and blue lights stopped at the emergency entrance, back doors open, night
+03 long emergency corridor with a stretcher in the middle, seen from the stretcher's height
+04 emergency room bay with a bed, monitor and curtain
+05 eye clinic room with desk, two chairs, slit lamp and a blank wall for an eye chart
+06 general ward with rows of beds, morning light
+07 intensive care room with monitors
+08 operating theatre with large lights
+09 children's ward with cheerful colours
+10 laboratory with microscopes
+11 teaching room with a large empty dark green board
+12 dark narrow street at night with one weak street light and an uneven footpath

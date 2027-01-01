@@ -1,0 +1,25 @@
+ORGAN STORIES - PERMANENT CAST
+The same ten people in every video. Same face, same clothes, same voice.
+All are made-up people, built by Claude with free tools.
+
+1. KABIR      Narrator. 30s, short beard, dark navy top. Tells every story.
+2. DR. NAZAR  Senior consultant and teacher. 50s, moustache, glasses, white coat, stethoscope. Jolly.
+3. ZOYA       Final-year student. Long hair, glasses, white coat, teal shirt. Curious.
+4. BILAL      Young patient. 19, blue shirt.
+5. AMMI       The mother. Maroon dress, cream dupatta. Caring and dramatic.
+6. DR. HINA   Emergency doctor and surgeon. Green hijab and scrubs. Calm under pressure.
+7. ASHA       Nurse. Light blue uniform, long black hair. Runs the ward.
+8. RAFIQ      Ambulance driver and paramedic. Full black beard, dark blue shirt.
+9. DADA JI    Elderly patient. White beard. Wise and funny.
+10. HAMZA     Lazy, funny classmate. White coat over a striped shirt.
+
+FREE LICENCES
+Human models, skin, hair and clothes: MakeHuman community (CC0, public domain). Commercial use allowed, no credit needed.
+
+SOURCES FOR THE RETINITIS PIGMENTOSA FILM
+- Parsons' Diseases of the Eye, 22nd ed., Sihota and Tandon, Elsevier 2015, pages 327-329.
+- Rashid A, et al. Ann Med. 2025;57(1):2470953. doi:10.1080/07853890.2025.2470953
+  Real Pakistani family with RP.
+- Sachidanandam R, Narayanan A. Indian J Public Health. 2024;68(4):488-494. doi:10.4103/ijph.ijph_270_23
+  RP and the risk of falls.
+- European Medicines Agency, Luxturna (gene therapy for RPE65 mutations).
